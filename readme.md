@@ -34,6 +34,7 @@ Smart contract programming language for the Ethereum Virtual Machine.
 ## Developer Tools
 
 - [ApeWorx](https://www.apeworx.io/) - Python-based smart contract development framework. [![Stars](https://badgen.net/github/stars/ApeWorX/ape)](https://github.com/ApeWorX/ape)
+- [Buidl Now](https://buidlnow.com/) - Browser-based tools for Solidity work such as ABI encoding and decoding, function selectors, storage slot calculation, EIP-712 hashing and CREATE2 address prediction. [![Stars](https://badgen.net/github/stars/pzzaworks/buidl-now)](https://github.com/pzzaworks/buidl-now)
 - [Foundry](https://www.getfoundry.sh/) - Fast smart contract development toolkit. [![Stars](https://badgen.net/github/stars/foundry-rs/foundry)](https://github.com/foundry-rs/foundry)
 - [Hardhat](https://hardhat.org/) - Ethereum development environment. [![Stars](https://badgen.net/github/stars/NomicFoundation/hardhat)](https://github.com/NomicFoundation/hardhat)
 - [oksolc](https://github.com/okcontract/oksolc) - Solidity compiler written in Zig with a parallel via-IR pipeline, aiming for byte-for-byte solc output compatibility. [![Stars](https://badgen.net/github/stars/okcontract/oksolc)](https://github.com/okcontract/oksolc)
