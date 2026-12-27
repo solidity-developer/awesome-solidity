@@ -62,6 +62,7 @@ Smart contract programming language for the Ethereum Virtual Machine.
 - [EEA EthTrust Security Levels Specification](https://entethalliance.org/specs/ethtrust-sl/) - Smart contract security certification requirements.
 - [Rekt News](https://rekt.news/) - Investigative journalism and incident analysis of DeFi exploits and hacks.
 - [SCH Smart Contract Audit Checklist](https://smartcontractshacking.com/tools/smart-contract-audit-checklist) - Interactive checklist for scoping and documenting Solidity security reviews.
+- [How to read a smart-contract audit report](https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/) - A method for reading an audit report from scope to finding status, and for checking that the code it describes is the code deployed.
 - [Smart Contract Security Field Guide](https://scsfg.io/) - Best practices and vulnerabilities resource.
 - [Building Secure Smart Contracts](https://github.com/crytic/building-secure-contracts) - Security guidelines & training by Trail of Bits. [![Stars](https://badgen.net/github/stars/crytic/building-secure-contracts)](https://github.com/crytic/building-secure-contracts)
 
